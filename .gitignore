@@ -1,6 +1,7 @@
 # Environment variables (SECRETS - NEVER COMMIT)
 .env
 config.py
+python check_connection.py
 
 # Log files
 *.log
