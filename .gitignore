@@ -1,5 +1,6 @@
 # Environment variables (SECRETS - NEVER COMMIT)
 .env
+config.py
 
 # Log files
 *.log
